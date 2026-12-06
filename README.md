@@ -12,6 +12,7 @@ English by default. Switch to Chinese with the **中文 / EN** button; the choic
 | Downtown in 3D | [`/downtown/`](https://shanem73.github.io/Chongqing/downtown/) | 24,000 buildings and the river bridges of the Yuzhong peninsula, by day or night |
 | Hongyadong by Night | [`/hongyadong/`](https://shanem73.github.io/Chongqing/hongyadong/) | Night scene of the Hongyadong stilt houses on the Jialing River |
 | Kuixinglou | [`/kuixinglou/`](https://shanem73.github.io/Chongqing/kuixinglou/) | The plaza on the 22nd floor, and the sky bridges over a 65.8 m drop |
+| Liziba Station | [`/liziba/`](https://shanem73.github.io/Chongqing/liziba/) | The monorail that runs through a 19-storey apartment block |
 
 ## Chongqing in Relief (home page)
 
@@ -24,7 +25,7 @@ An interactive 3D map of Chongqing's nine core districts, about 77 × 116 km:
 - optional satellite imagery: Sentinel-2 cloudless 2023 at about 45 m per pixel, with a 10 m image over the city centre;
 - an always-visible 3D north arrow that turns with the view (click it to face north), place names, contour lines and an elevation readout under the cursor;
 - an optional layer with downtown's ~24,300 buildings and its bridges standing on the terrain (heights use the same vertical exaggeration as the hills; set Relief to ×1 for true proportions);
-- a pin for Hongyadong that flies in and opens the night scene, and links to Downtown in 3D and Kuixinglou.
+- a pin for Hongyadong that flies in and opens the night scene, and links to Downtown in 3D, Kuixinglou and Liziba Station.
 
 ## Downtown in 3D
 
@@ -60,6 +61,17 @@ Kuixinglou (魁星楼), near Linjiangmen, is where Chongqing's terrain plays its
 - The surrounding buildings use real 3D-GloBFP footprints and heights. The sky bridges are placed from OpenStreetMap; the plaza, the tower and the well are modelled by hand from public descriptions, so their details are stylised.
 - Day and night modes and a 3D north arrow.
 
+## Liziba Station
+
+Liziba (李子坝) is the station where monorail Line 2 runs straight through a 19-storey building: shops on floors 1–5, the station on floors 6–8 (concourse, equipment floor, platforms) and homes on floors 9–19. The platforms are 26 m above the street and the train passes through 132 m of building.
+
+- **Ride the train**: a cab view from the Fotuguan side, along the cliff, into the building, a stop at the platform and out the other end toward Niujiaotuo.
+- Two 6-car trains run in both directions and stop at the station; preset views from the viewing deck, the platform and the portal.
+- **X-ray**: fades the building to show the six separate columns that carry the track. The track structure stands 20 cm clear of the building's own frame, which is why the homes above do not shake.
+- The viewing deck across Liziba Main Street with its crowd, street traffic, the Jiabin Road viaduct and the Jialing below.
+- The monorail alignment and Jiabin Road come from OpenStreetMap, the surrounding buildings from 3D-GloBFP and the slope from SRTM. The station building, trains and deck are modelled by hand from published figures, so their details are stylised.
+- The scene is turned so the track runs left to right; the north arrow still points to true north.
+
 ## Controls
 
 | Action | Mouse |
@@ -70,7 +82,7 @@ Kuixinglou (魁星楼), near Linjiangmen, is where Chongqing's terrain plays its
 
 ## Adding an attraction
 
-1. Put the new scene in its own folder, e.g. `ciqikou/index.html`, with a `← Chongqing map` link to `../` (see `hongyadong/`, `downtown/` and `kuixinglou/`).
+1. Put the new scene in its own folder, e.g. `ciqikou/index.html`, with a `← Chongqing map` link to `../` (see `hongyadong/`, `downtown/`, `kuixinglou/` and `liziba/`).
 2. Add a pin for it on the map in `index.html` and link the pin to the folder.
 
 ## How it is built
