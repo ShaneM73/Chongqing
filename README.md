@@ -20,7 +20,7 @@ An interactive 3D map of Chongqing's nine core districts, about 77 × 116 km:
 - district boundaries and a glowing outline of the nine core districts (DataV data, converted from GCJ-02 to WGS-84);
 - colour schemes: ink & jade, hypsometric tint, Viridis and grayscale relief;
 - optional satellite imagery: Sentinel-2 cloudless 2023 at about 45 m per pixel, with a 10 m image over the city centre;
-- a glowing north arrow, place names, contour lines and an elevation readout under the cursor;
+- an always-visible 3D north arrow that turns with the view (click it to face north), place names, contour lines and an elevation readout under the cursor;
 - a pin for Hongyadong that flies in and opens the night scene.
 
 ## Hongyadong by Night
