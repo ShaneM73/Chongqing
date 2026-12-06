@@ -1,6 +1,6 @@
 # Chongqing in 3D · 山城重庆
 
-A collection of explorable 3D scenes of **Chongqing**, the Mountain City. A 3D terrain map of the city is the home page; each attraction opens from a pin on the map and has a button back to it.
+A collection of explorable 3D scenes of **Chongqing**, the Mountain City. A 3D terrain map of the city is the home page. Four scenes open from it: downtown, Hongyadong, Kuixinglou and Liziba Station. Each has a button back to the map.
 
 **▶ Launch: https://shanem73.github.io/Chongqing/**
 
@@ -83,7 +83,8 @@ Liziba (李子坝) is the station where monorail Line 2 runs straight through a 
 ## Adding an attraction
 
 1. Put the new scene in its own folder, e.g. `ciqikou/index.html`, with a `← Chongqing map` link to `../` (see `hongyadong/`, `downtown/`, `kuixinglou/` and `liziba/`).
-2. Add a pin for it on the map in `index.html` and link the pin to the folder.
+2. Add a link label for it on the map in `index.html` (the `LABELS` list) and a button in the control panel, both pointing to the folder.
+3. Add it to the table at the top of this README and to the map's intro text.
 
 ## How it is built
 
