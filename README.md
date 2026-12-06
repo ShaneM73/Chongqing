@@ -22,6 +22,7 @@ An interactive 3D map of Chongqing's nine core districts, about 77 × 116 km:
 - colour schemes: ink & jade, hypsometric tint, Viridis and grayscale relief;
 - optional satellite imagery: Sentinel-2 cloudless 2023 at about 45 m per pixel, with a 10 m image over the city centre;
 - an always-visible 3D north arrow that turns with the view (click it to face north), place names, contour lines and an elevation readout under the cursor;
+- an optional layer with downtown's ~24,300 buildings and its bridges standing on the terrain (heights use the same vertical exaggeration as the hills; set Relief to ×1 for true proportions);
 - a pin for Hongyadong that flies in and opens the night scene.
 
 ## Downtown in 3D
@@ -32,7 +33,8 @@ A 3D model of the Yuzhong peninsula, Jiangbeizui and the Nan'an riverfront, abou
 - the bridges from OpenStreetMap, with decks joined across the rivers and piers to the ground or water; the Qiansimen and Dongshuimen cable-stayed towers and the Chaotianmen and Caiyuanba arches are modelled on top;
 - 10 m Sentinel-2 imagery as the ground, and a reflective river;
 - day and night modes: lit windows, shopfronts, tower crowns, bridge lights and aviation lights at night;
-- click a building to see its height, approximate floors, ground and roof elevation, and the source of the height.
+- click a building to see its height, approximate floors, ground and roof elevation, and the source of the height;
+- a 3D north arrow in the corner that turns with the view (click it to face north).
 
 Building heights are model estimates (3D-GloBFP reports errors of about 2–15 m by region), and the 90 m terrain softens Chongqing's cliffs.
 
