@@ -11,6 +11,7 @@ English by default. Switch to Chinese with the **中文 / EN** button; the choic
 | Chongqing in Relief | [`/`](https://shanem73.github.io/Chongqing/) | 3D terrain map of the city proper (主城九区) |
 | Downtown in 3D | [`/downtown/`](https://shanem73.github.io/Chongqing/downtown/) | 24,000 buildings and the river bridges of the Yuzhong peninsula, by day or night |
 | Hongyadong by Night | [`/hongyadong/`](https://shanem73.github.io/Chongqing/hongyadong/) | Night scene of the Hongyadong stilt houses on the Jialing River |
+| Kuixinglou | [`/kuixinglou/`](https://shanem73.github.io/Chongqing/kuixinglou/) | The plaza on the 22nd floor, and the sky bridges over a 65.8 m drop |
 
 ## Chongqing in Relief (home page)
 
@@ -23,7 +24,7 @@ An interactive 3D map of Chongqing's nine core districts, about 77 × 116 km:
 - optional satellite imagery: Sentinel-2 cloudless 2023 at about 45 m per pixel, with a 10 m image over the city centre;
 - an always-visible 3D north arrow that turns with the view (click it to face north), place names, contour lines and an elevation readout under the cursor;
 - an optional layer with downtown's ~24,300 buildings and its bridges standing on the terrain (heights use the same vertical exaggeration as the hills; set Relief to ×1 for true proportions);
-- a pin for Hongyadong that flies in and opens the night scene.
+- a pin for Hongyadong that flies in and opens the night scene, and links to Downtown in 3D and Kuixinglou.
 
 ## Downtown in 3D
 
@@ -49,6 +50,16 @@ An explorable night scene of Hongyadong (洪崖洞): stilt houses glowing gold a
 
 Settings are collected in `CONFIG` at the top of its script. Each object is its own component class (`HongyadongHero`, `QiansimenBridge`, `CruiseBoat`, `CitySkyline` and so on), and `HYD.components` in the browser console gives access to them.
 
+## Kuixinglou
+
+Kuixinglou (魁星楼), near Linjiangmen, is where Chongqing's terrain plays its best trick: the plaza feels like street level, but it is the roof of a 22-storey building. Two steel cable-stayed sky bridges, 23 m long and 4 m wide, cross from the plaza to the 22nd floor of the Gaosheng Chuangfu Centre, 65.8 m above Jiabin Road.
+
+- **Walk the sky bridge**: a guided walk at eye level from the plaza, across the bridge, a look straight down, and then the view up from the street.
+- Preset views: overview, plaza, on the bridge, from below.
+- The plaza with a stylised Chinese tower, lamps and people for scale; the 22-storey well under the bridges with a height gauge marked floor by floor; Jiabin Road with moving traffic; the cliff down to the Jialing; and the Qiansimen Bridge.
+- The surrounding buildings use real 3D-GloBFP footprints and heights. The sky bridges are placed from OpenStreetMap; the plaza, the tower and the well are modelled by hand from public descriptions, so their details are stylised.
+- Day and night modes and a 3D north arrow.
+
 ## Controls
 
 | Action | Mouse |
@@ -59,7 +70,7 @@ Settings are collected in `CONFIG` at the top of its script. Each object is its 
 
 ## Adding an attraction
 
-1. Put the new scene in its own folder, e.g. `ciqikou/index.html`, with a `← Chongqing map` link to `../` (see `hongyadong/` and `downtown/`).
+1. Put the new scene in its own folder, e.g. `ciqikou/index.html`, with a `← Chongqing map` link to `../` (see `hongyadong/`, `downtown/` and `kuixinglou/`).
 2. Add a pin for it on the map in `index.html` and link the pin to the folder.
 
 ## How it is built
